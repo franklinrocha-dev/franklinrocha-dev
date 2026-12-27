@@ -1,13 +1,19 @@
 <img src="img/capa.png" alt="Franklin Guilherme. IA, automação, dados e sites. Fundador da Arvetor, em Aracaju, Sergipe." width="100%">
 
 <p>
-<a href="https://arvetor.com.br/portfolio/"><img src="https://img.shields.io/badge/Portfólio-1F5BFF?style=for-the-badge" alt="Portfólio"></a>
-<a href="https://arvetor.com.br/portfolio/en/"><img src="https://img.shields.io/badge/Portfolio_(English)-0A0B0D?style=for-the-badge" alt="Portfolio in English"></a>
+<a href="https://guirocha-dev.netlify.app/"><img src="https://img.shields.io/badge/Meu_portfólio-1F5BFF?style=for-the-badge" alt="Meu portfólio"></a>
+<a href="https://arvetor.com.br/portfolio/"><img src="https://img.shields.io/badge/Portfólio_da_Arvetor-0A0B0D?style=for-the-badge" alt="Portfólio da Arvetor"></a>
 <a href="https://www.linkedin.com/in/franklin-guilherme/"><img src="https://img.shields.io/badge/LinkedIn-0A0B0D?style=for-the-badge" alt="LinkedIn"></a>
 <a href="https://wa.me/5579998179143"><img src="https://img.shields.io/badge/WhatsApp-0A0B0D?style=for-the-badge" alt="WhatsApp"></a>
 </p>
 
 Sou o Franklin, de Aracaju. Fundei a [Arvetor](https://arvetor.com.br), onde crio sites, sistemas e automações para empresas. Trabalho com Python, dados e inteligência artificial, e estudo Ciência da Computação (UNINTER) e Análise e Desenvolvimento de Sistemas (Estácio).
+
+## Meu portfólio
+
+<a href="https://guirocha-dev.netlify.app/"><img src="https://guirocha-dev.netlify.app/img/compartilhar.jpg" alt="Portfólio de Franklin Guilherme" width="100%"></a>
+
+Todos os projetos abaixo, em vídeo e com os links: **[guirocha-dev.netlify.app](https://guirocha-dev.netlify.app/)** ([código](https://github.com/franklinrocha-dev/portfolio))
 
 ## Projeto em destaque: Dr. Rafael Ismerim
 
@@ -23,6 +29,7 @@ Site para um cirurgião-dentista de Nossa Senhora das Dores e Aracaju. O dente e
 |:--|:--|
 | [Dr. Rafael Ismerim](https://dr-rafael-ismerim.netlify.app/) | Site de cirurgião-dentista com dente em 3D que acompanha a rolagem |
 | [Verdin](https://useverdin.com.br/) | Aplicativo de controle financeiro para iPhone, publicado na App Store |
+| [Rocha Café](https://rochacafe-se.netlify.app/) | Cardápio digital de cafeteria, com pedido pelo WhatsApp |
 | [Laura Leite](https://lauraleitepsi.com.br/) | Site de psicóloga e psicodramatista em Aracaju |
 | [Laura Leite, links](https://lauraleitepsi.com.br/links) | Página de links para o perfil do Instagram |
 | [Swyanne Rodrigues](https://lucent-starlight-3c5dbe.netlify.app/) | Site de fonoaudióloga infantil em Aracaju |
