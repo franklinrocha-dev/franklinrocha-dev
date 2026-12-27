@@ -17,15 +17,35 @@ Site para um cirurgião-dentista de Nossa Senhora das Dores e Aracaju. O dente e
 
 `JavaScript` `Three.js` `HTML` `CSS` · [Ver o site](https://dr-rafael-ismerim.netlify.app/)
 
-## Outros projetos
+## Sites e aplicativos no ar
+
+| Projeto | O que é |
+|:--|:--|
+| [Dr. Rafael Ismerim](https://dr-rafael-ismerim.netlify.app/) | Site de cirurgião-dentista com dente em 3D que acompanha a rolagem |
+| [Verdin](https://useverdin.com.br/) | Aplicativo de controle financeiro para iPhone, publicado na App Store |
+| [Laura Leite](https://lauraleitepsi.com.br/) | Site de psicóloga e psicodramatista em Aracaju |
+| [Laura Leite, links](https://lauraleitepsi.com.br/links) | Página de links para o perfil do Instagram |
+| [Swyanne Rodrigues](https://lucent-starlight-3c5dbe.netlify.app/) | Site de fonoaudióloga infantil em Aracaju |
+| [D'LUXX Center](https://dluxx-center.netlify.app/) | Vitrine de loja de cosméticos, com pedido pelo WhatsApp |
+| [Paula Chaves](https://estudiopaulachaves.netlify.app/) | Site de estúdio de fotografia em Manaus |
+| [Ledna Tôrres](https://lednatorres.netlify.app/) | Site de psicóloga em Aracaju |
+| [Vitrine Feminina](https://zippy-gumdrop-854e11.netlify.app/) | Vitrine de loja de moda em Manaus |
+| [Spa Massage](https://spa-massagem.netlify.app/) | Site de spa de massoterapia em Manaus |
+| [Arvetor](https://arvetor.com.br/) | Site da empresa ([código](https://github.com/franklinrocha-dev/arvetor-site)) |
+
+## Sistemas, dados e automação
 
 | Projeto | O que faz | Feito com |
 |:--|:--|:--|
-| [Verdin](https://useverdin.com.br/) | Aplicativo de controle financeiro para iPhone, publicado na App Store | iOS, site, assinaturas |
-| [Site da Arvetor](https://github.com/franklinrocha-dev/arvetor-site) | Site da empresa, com formulário que abre o WhatsApp com o texto pronto | HTML, CSS |
+| Arvetor Autonomia | Programa gratuito para Windows que ajuda pessoas com deficiência a se comunicar (em desenvolvimento, código privado) | Python, PySide6, MediaPipe |
 | Rocha Café | Cardápio, reservas e pagamento em ambiente de teste do Mercado Pago (código privado) | Python, Flask, SQLite |
 | [Previsão de preços de imóveis](https://github.com/franklinrocha-dev/previsao-precos-imoveis) | Estima o preço de um imóvel a partir de dados | Python, Pandas, Scikit-Learn |
-| [PyAgenda](https://github.com/franklinrocha-dev/PyAgenda-CLI---projeto---criando-agenda) | Agenda de contatos que funciona no terminal | Python, SQLite |
+| [Cadastro de clientes](https://github.com/franklinrocha-dev/Sistema-de-Cadastro-de-Clientes-com-Interface-e-Exporta-o-para-Excel.) | Cadastro com interface e exportação para Excel | Python |
+| [Envio automático de e-mails](https://github.com/franklinrocha-dev/Focado-em-documenta-o-t-cnica-e-organiza-o-) | Robô que envia arquivos por e-mail sozinho | Python, RPA |
+| [PyAgenda](https://github.com/franklinrocha-dev/PyAgenda-CLI---projeto---criando-agenda) | Agenda que funciona no terminal | Python, SQLite |
+| [Gerador de boletos](https://github.com/franklinrocha-dev/boletos) | Tela de sistema financeiro com emissão de boletos | HTML, CSS, JavaScript |
+| [Calculadora](https://github.com/franklinrocha-dev/calculadora) | Calculadora com interface gráfica | Python |
+| [PythonSimples](https://github.com/franklinrocha-dev/PythonSimples) | Exercícios de Python | Python |
 
 ## O que eu faço
 
