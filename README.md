@@ -29,10 +29,10 @@ Site para um cirurgião-dentista de Nossa Senhora das Dores e Aracaju. O dente e
 
 ## O que eu faço
 
-- **Sites e landing pages** com a cara de cada cliente e contato direto pelo WhatsApp
-- **Sistemas e automação** para tirar da equipe o trabalho repetitivo
+- **Front-end**: sites e páginas com a cara de cada cliente, em HTML, CSS e JavaScript
+- **Back-end**: sistemas, bancos de dados e integrações com Python, Flask e SQL
+- **Engenharia de IA**: IA generativa, agentes, RAG e automação de processos
 - **Dados**: organização, relatórios e painéis com Python, SQL e Power BI
-- **Inteligência artificial**: agentes, RAG e integração com sistemas
 
 ## Vamos conversar
 
