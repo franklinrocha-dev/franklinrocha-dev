@@ -40,11 +40,12 @@ Os principais projetos, em vídeo e com os links: **[franklinrocha-dev.github.io
 | [Calculadora](https://github.com/franklinrocha-dev/calculadora) | Calculadora com interface gráfica | Python |
 | [PythonSimples](https://github.com/franklinrocha-dev/PythonSimples) | Exercícios de Python | Python |
 
-## Aplicativo e site
+## Aplicativo e sites
 
 | Projeto | O que é |
 |:--|:--|
 | [Verdin](https://useverdin.com.br/) | Aplicativo de controle financeiro para iPhone, publicado na App Store |
+| [Dr. Rafael Ismerim](https://dr-rafael-ismerim.netlify.app/) | Site de cirurgião-dentista com um dente em 3D que acompanha a rolagem |
 | [La Sucre Confeitaria](https://franklinrocha-dev.github.io/la-sucre-confeitaria/) | Prévia de site com um cheesecake em 3D que se monta conforme a página rola |
 
 ## O que eu faço
