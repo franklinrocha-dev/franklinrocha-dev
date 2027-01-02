@@ -1,19 +1,31 @@
 <img src="img/capa.png" alt="Franklin Guilherme. IA, automação, dados e sites. Fundador da Arvetor, em Aracaju, Sergipe." width="100%">
 
 <p>
-<a href="https://guirocha-dev.netlify.app/"><img src="https://img.shields.io/badge/Meu_portfólio-1F5BFF?style=for-the-badge" alt="Meu portfólio"></a>
+<a href="https://franklinrocha-dev.github.io/portfolio/"><img src="https://img.shields.io/badge/Meu_portfólio-1F5BFF?style=for-the-badge" alt="Meu portfólio"></a>
 <a href="https://arvetor.com.br/portfolio/"><img src="https://img.shields.io/badge/Portfólio_da_Arvetor-0A0B0D?style=for-the-badge" alt="Portfólio da Arvetor"></a>
 <a href="https://www.linkedin.com/in/franklin-guilherme/"><img src="https://img.shields.io/badge/LinkedIn-0A0B0D?style=for-the-badge" alt="LinkedIn"></a>
 <a href="https://wa.me/5579998179143"><img src="https://img.shields.io/badge/WhatsApp-0A0B0D?style=for-the-badge" alt="WhatsApp"></a>
 </p>
 
-Sou o Franklin, de Aracaju. Fundei a [Arvetor](https://arvetor.com.br), onde crio sites, sistemas e automações para empresas. Trabalho com Python, dados e inteligência artificial, e estudo Ciência da Computação (UNINTER) e Análise e Desenvolvimento de Sistemas (Estácio).
+**Analista de IA e Automação | Consultor de IA**
+
+Sou o Franklin, de Aracaju. Uso inteligência artificial para automatizar o trabalho de empresas: agentes de IA, automações, dados, painéis e, com apoio de IA generativa, sites e sistemas. Fundei a [Arvetor](https://arvetor.com.br) e estudo Ciência da Computação (UNINTER) e Análise e Desenvolvimento de Sistemas (Estácio, conclusão em abril de 2027).
+
+Busco vagas remotas ou em Aracaju em IA, automação, implantação, processos, projetos de TI, suporte ou dados.
+
+## Experiência
+
+| Trabalho | O que automatizei com IA |
+|:--|:--|
+| **Consultor de IA e Automação**<br>Grupo J Cruz, ago. a nov. de 2026 | Leitura dos documentos de 14 condomínios e envio dos e-mails no horário agendado. Economia de R$ 4 a 5 mil por mês |
+| **Consultor de IA Generativa e Dados**<br>DH Promotora (contratos do Banese), out. de 2025 a mar. de 2026 | Venda de contratos, da organização dos leads ao relatório. Mais de R$ 300 mil a mais em um mês, chegando a cerca de R$ 500 mil |
+| **Consultor de Dados e Automação com IA**<br>The B-Burgers, mar. de 2023 a out. de 2026 | Controle de notas fiscais e estoque por foto, com relatório no fim do mês do que falta |
 
 ## Meu portfólio
 
-<a href="https://guirocha-dev.netlify.app/"><img src="https://guirocha-dev.netlify.app/img/compartilhar.jpg" alt="Portfólio de Franklin Guilherme" width="100%"></a>
+<a href="https://franklinrocha-dev.github.io/portfolio/"><img src="https://franklinrocha-dev.github.io/portfolio/img/compartilhar.jpg" alt="Portfólio de Franklin Guilherme" width="100%"></a>
 
-Todos os projetos abaixo, em vídeo e com os links: **[guirocha-dev.netlify.app](https://guirocha-dev.netlify.app/)** ([código](https://github.com/franklinrocha-dev/portfolio))
+Todos os projetos abaixo, em vídeo e com os links: **[franklinrocha-dev.github.io/portfolio](https://franklinrocha-dev.github.io/portfolio/)** ([código](https://github.com/franklinrocha-dev/portfolio))
 
 ## Projeto em destaque: Dr. Rafael Ismerim
 
@@ -56,11 +68,11 @@ Site para um cirurgião-dentista de Nossa Senhora das Dores e Aracaju. O dente e
 
 ## O que eu faço
 
-- **Front-end**: sites e páginas com a cara de cada cliente, em HTML, CSS e JavaScript
-- **Back-end**: sistemas, bancos de dados e integrações com Python, Flask e SQL
-- **Engenharia de IA**: IA generativa, agentes, RAG e automação de processos
-- **Dados**: organização, relatórios e painéis com Python, SQL e Power BI
+- **IA e automação**: IA generativa, engenharia de prompts, agentes de IA e automação de processos
+- **Dados**: organização, relatórios e painéis com Python, SQL, MySQL e Power BI
+- **Sites e sistemas**: desenvolvidos com apoio de IA, em HTML, CSS, JavaScript, Python e Flask
+- **Em estudo**: LangChain, LangGraph e RAG
 
 ## Vamos conversar
 
-Quer um site ou precisa automatizar algo? [Me chame no WhatsApp](https://wa.me/5579998179143) ou no [LinkedIn](https://www.linkedin.com/in/franklin-guilherme/).
+Tem uma vaga ou precisa automatizar algo? [Me chame no WhatsApp](https://wa.me/5579998179143) ou no [LinkedIn](https://www.linkedin.com/in/franklin-guilherme/).
