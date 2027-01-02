@@ -56,4 +56,4 @@ Os principais projetos, em vídeo e com os links: **[franklinrocha-dev.github.io
 
 ## Vamos conversar
 
-Tem uma vaga ou precisa automatizar algo? [Me chame no WhatsApp](https://wa.me/5579998179143) ou no [LinkedIn](https://www.linkedin.com/in/franklin-guilherme/).
+Tem uma vaga ou precisa automatizar algo? Entre em contato pelo WhatsApp: [(79) 99817-9143](https://wa.me/5579998179143) ou no [LinkedIn](https://www.linkedin.com/in/franklin-guilherme/).
